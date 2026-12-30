@@ -1,4 +1,4 @@
-# NEXUS Gas Pulse
+# NEXUS Conductor
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-NEXUS Gas Pulse is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://nexusconductor.com/
+NEXUS Conductor is a technology services studio that builds custom websites and web applications, redesigns sites, provides managed hosting and maintenance, and delivers AI agents, business automation and MCP/API integration on a quotation basis. Through its NEXUS Marketplace it runs its own data APIs and MCP connectors in production, including NEXUS Gas Pulse, a free, read-only remote MCP connector (and paid x402 API) that returns live Base mainnet gas observations with block context, fee provenance and expiry, plus contact-data tools published on Apify.
+
+**Areas:** Company · AI Agents · MCP · Blockchain · Gas Fees · Base · x402 · Web Development · Automation · Integration
+
+## NEXUS Conductor on APIs.io
+
+Everything profiled for NEXUS Conductor is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nexusconductor-com/](https://apis.io/providers/nexusconductor-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [NEXUS Conductor Base API](https://apis.io/apis/nexusconductor-com/nexusconductor-com-base-api/) — The Base API from NEXUS Conductor, for base.
+- [NEXUS Conductor Gas API](https://apis.io/apis/nexusconductor-com/nexusconductor-com-gas-api/) — The Gas API from NEXUS Conductor, for gas.
+- [NEXUS Conductor Solana API](https://apis.io/apis/nexusconductor-com/nexusconductor-com-solana-api/) — The Solana API from NEXUS Conductor, for solana.
+- [NEXUS Conductor Token API](https://apis.io/apis/nexusconductor-com/nexusconductor-com-token-api/) — The Token API from NEXUS Conductor, for token.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [NEXUS Conductor Agentic Access](https://apis.io/agentic-access/nexusconductor-com/nexusconductor-com-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [GasPulseReport](https://apis.io/schemas/nexusconductor-com/nexusconductor-com-gas-pulse-report/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nexusconductor Com Context](https://apis.io/jsonld/nexusconductor-com/nexusconductor-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [NEXUS Conductor Openapi Overlay](https://apis.io/overlays/nexusconductor-com/nexusconductor-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [NEXUS Conductor API Rules](https://apis.io/rules/nexusconductor-com/nexusconductor-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [NEXUS Conductor Authentication](https://apis.io/security/nexusconductor-com/nexusconductor-com-authentication/)
+- [NEXUS Conductor Domain Security](https://apis.io/security/nexusconductor-com/nexusconductor-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [NEXUS Conductor Plans Pricing](https://apis.io/plans/nexusconductor-com/nexusconductor-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [NEXUS Conductor Rate Limits](https://apis.io/rate-limits/nexusconductor-com/nexusconductor-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://nexusconductor.com/)
+- [Getting started](https://nexusconductor.com/marketplace/integrate/)
+- [Support](https://nexusconductor.com/contact.html)
+- [Terms of service](https://gas-pulse.nexusconductor.com/terms)
+- [Privacy policy](https://nexusconductor.com/privacy.html)
+
+## API Evangelist rating
+
+**Kin Score 54.7** — strong · rubric 0.42.1 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 62.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 40.0 |
+
+**Agent readiness 42.4** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 19.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nexusconductor-com/](https://apis.io/providers/nexusconductor-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for NEXUS Conductor: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nexusconductor-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
